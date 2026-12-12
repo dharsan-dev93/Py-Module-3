@@ -37,7 +37,8 @@ Enter index to remove: 2
 New string: Pyhon
 ```
 
-![Program and output](image/03_remove_index.png)
+<img width="1100" height="670" alt="03_remove_index" src="https://github.com/user-attachments/assets/2e08b95d-bf89-4b22-bfea-06bd299f2055" />
+
 
 ## Result
 Thus, the Python program to remove a character at the specified index was executed successfully.
