@@ -11,25 +11,10 @@ To write a Python program to check whether the string `"google"` is a palindrome
 5. Print whether the string is a palindrome.
 
 ## 🧾 Program
-```python
-text = "google"
-reverse = ""
+s = "google" rev = s[::-1]
 
-for char in text:
-    reverse = char + reverse
-
-if text == reverse:
-    print(text, "is a palindrome")
-else:
-    print(text, "is not a palindrome")
-```
-
+if s == rev: print("Palindrome") else: print("Not a palindrome")
 ## Output
-```text
-google is not a palindrome
-```
-
-![Program and output](image/04_palindrome.png)
 
 ## Result
 Thus, the Python program to check whether a string is a palindrome without using a built-in palindrome function was executed successfully.
