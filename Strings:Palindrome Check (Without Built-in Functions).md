@@ -15,6 +15,7 @@ s = "google" rev = s[::-1]
 
 if s == rev: print("Palindrome") else: print("Not a palindrome")
 ## Output
+<img width="317" height="215" alt="14" src="https://github.com/user-attachments/assets/c7c0ab78-af45-4f30-a705-61f12d49c42b" />
 
 ## Result
 Thus, the Python program to check whether a string is a palindrome without using a built-in palindrome function was executed successfully.
