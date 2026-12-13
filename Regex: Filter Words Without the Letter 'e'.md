@@ -11,25 +11,16 @@ To filter and display all words from a list that do not contain the letter `e`, 
 5. Print the filtered list.
 
 ## 🧾 Program
-```python
 import re
 
-items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+l1 = [] items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 
-filtered = []
-for word in items:
-    if not re.search(r'e', word):
-        filtered.append(word)
+for i in items: if not re.search(r"e", i): l1.append(i)
 
-print("Words without 'e':", filtered)
-```
+print(l1)
 
 ## Output
-```text
-Words without 'e': ['goal', 'sit']
-```
 
-![Program and output](image/02_regex_filter.png)
 
 ## Result
 Thus, the Python program to filter words without the letter `e` using regular expressions was executed successfully.
