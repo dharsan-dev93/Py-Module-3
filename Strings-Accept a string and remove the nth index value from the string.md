@@ -18,6 +18,7 @@ def remove(s, n): a = "" for i in range(len(s)): if i != n: a += s[i] return a
 text = input() n = int(input()) print(remove(text, n))
 
 ## Output
+<img width="335" height="337" alt="13" src="https://github.com/user-attachments/assets/2b95d250-a906-44f1-afb1-17f35f9e14f1" />
 
 ## Result
 Thus, the Python program to remove a character at the specified index was executed successfully.
